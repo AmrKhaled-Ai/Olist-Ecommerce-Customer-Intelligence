@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+.ipynb_checkpoints/
+.DS_Store
+
+Processed/
+Row/olist_geolocation_dataset.csv
+Row/olist_products_dataset.csv
+Row/olist_sellers_dataset.csv
+Row/product_category_name_translation.csv
