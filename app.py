@@ -703,7 +703,7 @@ st.sidebar.divider()
 st.sidebar.caption("Olist Ecommerce Customer Intelligence")
 st.sidebar.markdown(
     "<div style='position:relative; padding-top:8px;'>"
-    "<a href='https://www.linkedin.com/' target='_blank' "
+    "<a href='https://www.linkedin.com/in/amrkhaledelmohamady/' target='_blank' "
     "style='display:flex;align-items:center;gap:9px;color:#0A66C2;"
     "text-decoration:none;font-weight:600;font-size:14px;'>"
     "<svg xmlns='http://www.w3.org/2000/svg' width='22' height='22' "
